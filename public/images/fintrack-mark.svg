@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Fintrack wallet and rising chart</title>
+  <defs>
+    <linearGradient id="fintrack" x1="12" y1="104" x2="113" y2="16" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0284C7"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <path d="M25 39h69a9 9 0 0 1 9 9v48a10 10 0 0 1-10 10H24a11 11 0 0 1-11-11V48a9 9 0 0 1 9-9h3Z" stroke="url(#fintrack)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m29 35 16-17a18 18 0 0 1 26 0l15 16M45 37l12-13a8 8 0 0 1 12 0l11 12" stroke="url(#fintrack)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m20 83 20-22 15 13 38-42" stroke="url(#fintrack)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m79 31 18-3 1-18 15 4-4 19-18 3-12-5Z" fill="url(#fintrack)"/>
+  <path d="M91 63h17a7 7 0 0 1 7 7v17a7 7 0 0 1-7 7H91a7 7 0 0 1-7-7V70a7 7 0 0 1 7-7Z" fill="#fff" stroke="url(#fintrack)" stroke-width="6"/>
+  <circle cx="99.5" cy="78.5" r="3.5" fill="#10B981"/>
+</svg>
